@@ -1,0 +1,19 @@
+---
+npm_xyz: "067"
+syslog_server: "192.168.67.1"
+
+router_policy:
+  loopback:
+    name: "Loopback67"
+    ip: "10.67.67.1"
+    mask: "255.255.255.255"
+    description: "PROTECTED_BY_GUARDIAN_067"
+
+switch_policy:
+  vlan:
+    id: 567
+    name: "GUARDIAN_067"
+
+guardian:
+  poll_interval: 15
+  max_heal_attempts: 3
